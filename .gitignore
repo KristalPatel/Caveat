@@ -1,0 +1,20 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+# models, databases, uploads
+models/
+*.onnx
+*.pdparams
+*.db
+*.sqlite3
+uploads/
+# never commit real documents, test files (until freeze) or secrets
+data/real/
+data/test_locked/
+.env
+*.secret
+.streamlit/secrets.toml

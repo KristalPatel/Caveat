@@ -1,0 +1,19 @@
+# Default: both team members
+*                               @KristalPatel @Shreyaa2808
+
+# Shared contract: both must coordinate
+/contracts/                     @KristalPatel @Shreyaa2808
+
+# Person A — Perception and Data
+/perception/                    @KristalPatel
+/data/generator/                @KristalPatel
+
+# Person B — Trust and Product
+/trust/                         @Shreyaa2808
+/orchestrator/                  @Shreyaa2808
+/app/                           @Shreyaa2808
+/bench/                         @Shreyaa2808
+/data/specs/                    @Shreyaa2808
+/tools/                         @Shreyaa2808
+
+/bench/candidates/perception/   @KristalPatel
