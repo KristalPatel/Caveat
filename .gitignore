@@ -1,18 +1,22 @@
-# environments and caches
+
+# Python environments and caches
 .venv/
 __pycache__/
 *.pyc
 .pytest_cache/
 .ruff_cache/
 *.egg-info/
-# models, databases, uploads
+
+# Models, databases and uploads
 models/
 *.onnx
 *.pdparams
+*.pt
 *.db
 *.sqlite3
 uploads/
-# never commit real documents, test files (until freeze) or secrets
+
+# Never commit real documents, locked test files or secrets
 data/real/
 data/test_locked/
 .env

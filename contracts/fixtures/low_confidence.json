@@ -1,0 +1,363 @@
+{
+  "schema_version": "1.0",
+  "doc_id": "c2c2c2c2c2c2c2c2",
+  "doc_type": "marks_v1",
+  "source_file": "c2c2c2c2c2c2c2c2.png",
+  "pages": 1,
+  "status": "ok",
+  "error": null,
+  "fields": [
+    {
+      "name": "institution_name",
+      "value": "Sample Institute of Technology",
+      "raw_text": "Sample Institute of Technology",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.1,
+        "x1": 0.4,
+        "y1": 0.13
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "exam_name",
+      "value": "End Semester Examination",
+      "raw_text": "End Semester Examination",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.1,
+        "x1": 0.4,
+        "y1": 0.13
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "student_name",
+      "value": "Asha Patel",
+      "raw_text": "Asha Patel",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.1,
+        "x1": 0.4,
+        "y1": 0.13
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "roll_number",
+      "value": "24CS012",
+      "raw_text": "24CS012",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.1,
+        "x1": 0.4,
+        "y1": 0.13
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.5,
+      "p_correct": 0.41,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "semester",
+      "value": "3",
+      "raw_text": "3",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.1,
+        "x1": 0.4,
+        "y1": 0.13
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "academic_year",
+      "value": "2025-26",
+      "raw_text": "2025-26",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.1,
+        "x1": 0.4,
+        "y1": 0.13
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "issue_date",
+      "value": "2026-01-15",
+      "raw_text": "2026-01-15",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.1,
+        "x1": 0.4,
+        "y1": 0.13
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.9,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "subjects[0].code",
+      "value": "CS201",
+      "raw_text": "CS201",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.4,
+        "x1": 0.4,
+        "y1": 0.43000000000000005
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "subjects[0].name",
+      "value": "DBMS",
+      "raw_text": "DBMS",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.4,
+        "x1": 0.4,
+        "y1": 0.43000000000000005
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "subjects[0].max_marks",
+      "value": "100",
+      "raw_text": "100",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.4,
+        "x1": 0.4,
+        "y1": 0.43000000000000005
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "subjects[0].marks_obtained",
+      "value": "78",
+      "raw_text": "78",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.4,
+        "x1": 0.4,
+        "y1": 0.43000000000000005
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "subjects[1].code",
+      "value": "CS202",
+      "raw_text": "CS202",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.45,
+        "x1": 0.4,
+        "y1": 0.48
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "subjects[1].name",
+      "value": "OS",
+      "raw_text": "OS",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.45,
+        "x1": 0.4,
+        "y1": 0.48
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "subjects[1].max_marks",
+      "value": "100",
+      "raw_text": "100",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.45,
+        "x1": 0.4,
+        "y1": 0.48
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "subjects[1].marks_obtained",
+      "value": "81",
+      "raw_text": "81",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.45,
+        "x1": 0.4,
+        "y1": 0.48
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "total_obtained",
+      "value": "159",
+      "raw_text": "159",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.1,
+        "x1": 0.4,
+        "y1": 0.13
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "total_max",
+      "value": "200",
+      "raw_text": "200",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.1,
+        "x1": 0.4,
+        "y1": 0.13
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "percentage",
+      "value": "79.5",
+      "raw_text": "79.5",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.1,
+        "x1": 0.4,
+        "y1": 0.13
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    },
+    {
+      "name": "result_status",
+      "value": "PASS",
+      "raw_text": "PASS",
+      "bbox": {
+        "page": 1,
+        "x0": 0.1,
+        "y0": 0.1,
+        "x1": 0.4,
+        "y1": 0.13
+      },
+      "engine": "tesseract",
+      "raw_confidence": 0.95,
+      "p_correct": 0.97,
+      "features": {},
+      "alternatives": [],
+      "missing_reason": null
+    }
+  ],
+  "quality": {
+    "blur": 18.0,
+    "skew_degrees": null,
+    "min_side_px": null,
+    "warnings": [
+      "low_resolution"
+    ]
+  },
+  "transforms": [],
+  "pipeline_version": "fixture-1"
+}

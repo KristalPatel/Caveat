@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "doc_id": "c6c6c6c6c6c6c6c6",
+  "doc_type": "unsupported",
+  "source_file": "c6c6c6c6c6c6c6c6.png",
+  "pages": 1,
+  "status": "ok",
+  "error": null,
+  "fields": [],
+  "quality": {
+    "blur": null,
+    "skew_degrees": null,
+    "min_side_px": null,
+    "warnings": []
+  },
+  "transforms": [],
+  "pipeline_version": "fixture-1"
+}
