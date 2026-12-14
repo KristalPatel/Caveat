@@ -1,3 +1,4 @@
+
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
@@ -6,7 +7,7 @@ build-backend = "setuptools.build_meta"
 name = "nebula-veritas"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["pydantic>=2"]
+dependencies = ["pydantic>=2.6"]
 
 [project.optional-dependencies]
 perception = []  # Person A edits this
@@ -15,3 +16,6 @@ dev = ["pytest", "ruff"]  # Person B
 
 [tool.setuptools.packages.find]
 include = ["contracts*", "perception*", "trust*", "orchestrator*", "app*", "bench*", "tools*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "perception/tests"]
